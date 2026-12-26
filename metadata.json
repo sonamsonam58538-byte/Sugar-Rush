@@ -1,0 +1,6 @@
+{
+  "name": "Sugar Rush Run",
+  "description": "A sunlit 3D candy temple endless runner with articulated characters, multiple camera views, abilities, power-ups, and an upgrade store.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
